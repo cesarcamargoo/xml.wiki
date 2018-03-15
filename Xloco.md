@@ -1,6 +1,6 @@
 
 <xloco>
-    <usuario nbusuario="profe">
+    <usuario nbusuario="p">
         <ontologia nbontologia="contador">
             <ideal nbideal="isan">
 <atributos>
